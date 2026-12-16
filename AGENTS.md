@@ -78,3 +78,7 @@ Then summarize:
 - benchmark delta;
 - known limitations;
 - recommended next experiment.
+
+## Verification
+
+When reporting a comparison, pair results by task ID and input revision. Count failed and missing runs separately and keep the holdout independent of tuning. Include the command and corpus version needed to reproduce the result.
